@@ -1,4 +1,4 @@
-# Taking input in the form
+1. # Taking input in the form
 
 ## There are 2 ways for this : 
 
@@ -12,7 +12,8 @@ Advantages and Disadvantages :
    Manipulating the dom should be left to react.
 
 3.Advantages of using state variable:
-A. Since , updation is done at every key stroke , we can provide user feedback at every keystroke.
-B. By simply setting the value of the input field to the state variable , proper 2 way binding can be carried out.
-C. The value can be used throughout the program.
+
+* A. Since , updation is done at every key stroke , we can provide user feedback at every keystroke.
+*  B. By simply setting the value of the input field to the state variable , proper 2 way binding can be carried out.
+* C. The value can be used throughout the program.
 
